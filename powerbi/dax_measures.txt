@@ -1,0 +1,208 @@
+// =============================================================================
+// SupplyChainX — DAX Measure Library
+// Paste these into a dedicated "_Measures" table in Power BI Desktop.
+// Assumes the star schema described in data_model.md (Fact_Orders +
+// Dim_Date/Dim_Customer/Dim_Product/Dim_Geography). If you're using a
+// single flat table instead, replace `Fact_Orders` with your table name.
+// =============================================================================
+
+// ---------------------------------------------------------------------------
+// Core financial measures
+// ---------------------------------------------------------------------------
+
+Total Sales = SUM ( Fact_Orders[Sales] )
+
+Total Profit = SUM ( Fact_Orders[Profit] )
+
+Total Orders = DISTINCTCOUNT ( Fact_Orders[Order_ID] )
+
+Total Line Items = COUNTROWS ( Fact_Orders )
+
+Overall Profit Margin =
+DIVIDE ( [Total Profit], [Total Sales], 0 )
+
+Average Order Value =
+DIVIDE ( [Total Sales], [Total Orders], 0 )
+
+Average Discount = AVERAGE ( Fact_Orders[Discount] )
+
+Average Shipping Cost = AVERAGE ( Fact_Orders[Shipping_Cost] )
+
+Profitable Line Items % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Orders ), Fact_Orders[Profit] > 0 ),
+    [Total Line Items], 0
+)
+
+Loss Making Line Items % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Orders ), Fact_Orders[Profit] < 0 ),
+    [Total Line Items], 0
+)
+
+// ---------------------------------------------------------------------------
+// Time intelligence (requires Dim_Date marked as a Date Table)
+// ---------------------------------------------------------------------------
+
+Sales YTD = TOTALYTD ( [Total Sales], Dim_Date[Date] )
+
+Sales PY = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( Dim_Date[Date] ) )
+
+Sales YoY % =
+DIVIDE ( [Total Sales] - [Sales PY], [Sales PY], 0 )
+
+Sales MoM % =
+VAR CurrentMonthSales = [Total Sales]
+VAR PriorMonthSales =
+    CALCULATE ( [Total Sales], DATEADD ( Dim_Date[Date], -1, MONTH ) )
+RETURN
+    DIVIDE ( CurrentMonthSales - PriorMonthSales, PriorMonthSales, 0 )
+
+Running Total Sales =
+CALCULATE (
+    [Total Sales],
+    FILTER ( ALL ( Dim_Date[Date] ), Dim_Date[Date] <= MAX ( Dim_Date[Date] ) )
+)
+
+// ---------------------------------------------------------------------------
+// Delivery & operations
+// ---------------------------------------------------------------------------
+
+Average Delivery Days = AVERAGE ( Fact_Orders[Delivery_Days] )
+
+Late Delivery Rate =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Orders ), Fact_Orders[Late_Delivery] = TRUE () ),
+    [Total Line Items], 0
+)
+
+Fast Shipping Rate =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( Fact_Orders ), Fact_Orders[Fast_Shipping] = TRUE () ),
+    [Total Line Items], 0
+)
+
+// ---------------------------------------------------------------------------
+// Customer analytics
+// ---------------------------------------------------------------------------
+
+Unique Customers = DISTINCTCOUNT ( Fact_Orders[Customer_ID] )
+
+Customer Lifetime Value =
+DIVIDE ( [Total Sales], [Unique Customers], 0 )
+
+// Top-N customer rank, for conditional formatting / top-N filtering visuals.
+Customer Sales Rank =
+RANKX ( ALL ( Dim_Customer[Customer_Name] ), CALCULATE ( [Total Sales] ) )
+
+// ---------------------------------------------------------------------------
+// Product / Pareto analytics
+// ---------------------------------------------------------------------------
+
+Product Sales Rank =
+RANKX ( ALL ( Dim_Product[Product_Name] ), CALCULATE ( [Total Sales] ) )
+
+Cumulative Product Sales Share =
+VAR CurrentRank = [Product Sales Rank]
+VAR CumulativeSales =
+    CALCULATE (
+        [Total Sales],
+        FILTER ( ALL ( Dim_Product[Product_Name] ), [Product Sales Rank] <= CurrentRank )
+    )
+RETURN
+    DIVIDE ( CumulativeSales, CALCULATE ( [Total Sales], ALL ( Dim_Product ) ), 0 )
+
+ABC Class =
+VAR Share = [Cumulative Product Sales Share]
+RETURN
+    SWITCH (
+        TRUE (),
+        Share <= 0.80, "A",
+        Share <= 0.95, "B",
+        "C"
+    )
+
+// ---------------------------------------------------------------------------
+// KPI-card formatted text measures (useful for card visuals with mixed units)
+// ---------------------------------------------------------------------------
+
+KPI Total Sales Label =
+"Total Sales: " & FORMAT ( [Total Sales], "$#,##0" )
+
+KPI Profit Margin Label =
+"Margin: " & FORMAT ( [Overall Profit Margin], "0.0%" )
+
+// ---------------------------------------------------------------------------
+// Entity counts (KPI cards: Customer Count, Product Count, Market Count, Country Count)
+// ---------------------------------------------------------------------------
+
+Customer Count = DISTINCTCOUNT ( Fact_Orders[Customer_ID] )
+
+Product Count = DISTINCTCOUNT ( Fact_Orders[Product_ID] )
+
+Market Count = DISTINCTCOUNT ( Dim_Geography[Market] )
+
+Country Count = DISTINCTCOUNT ( Dim_Geography[Country] )
+
+// ---------------------------------------------------------------------------
+// Growth measures (explicit names matching the requested KPI list)
+// ---------------------------------------------------------------------------
+
+Monthly Sales = [Total Sales]  // context comes from the Dim_Date month on the visual/axis
+
+YoY Growth % = [Sales YoY %]
+
+MoM Growth % = [Sales MoM %]
+
+Running Total = [Running Total Sales]
+
+Late Delivery % = [Late Delivery Rate]
+
+// ---------------------------------------------------------------------------
+// Leaderboard measures (dynamic "top N" labels for KPI cards)
+// ---------------------------------------------------------------------------
+
+Top Customer =
+VAR TopRow =
+    TOPN ( 1, ALL ( Dim_Customer[Customer_Name] ), CALCULATE ( [Total Sales] ), DESC )
+RETURN
+    CALCULATE ( SELECTEDVALUE ( Dim_Customer[Customer_Name] ), TopRow )
+
+Top Product =
+VAR TopRow =
+    TOPN ( 1, ALL ( Dim_Product[Product_Name] ), CALCULATE ( [Total Sales] ), DESC )
+RETURN
+    CALCULATE ( SELECTEDVALUE ( Dim_Product[Product_Name] ), TopRow )
+
+Top Country =
+VAR TopRow =
+    TOPN ( 1, ALL ( Dim_Geography[Country] ), CALCULATE ( [Total Sales] ), DESC )
+RETURN
+    CALCULATE ( SELECTEDVALUE ( Dim_Geography[Country] ), TopRow )
+
+Top Region =
+VAR TopRow =
+    TOPN ( 1, ALL ( Dim_Geography[Region] ), CALCULATE ( [Total Sales] ), DESC )
+RETURN
+    CALCULATE ( SELECTEDVALUE ( Dim_Geography[Region] ), TopRow )
+
+// ---------------------------------------------------------------------------
+// Dynamic titles (used on Executive Overview / Regional Performance pages)
+// ---------------------------------------------------------------------------
+
+Dynamic Page Title =
+"Executive Overview — " &
+    IF (
+        ISFILTERED ( Dim_Date[Year] ),
+        SELECTEDVALUE ( Dim_Date[Year], "Multiple Years" ),
+        "All Years"
+    )
+
+Dynamic Region Title =
+"Regional Performance — " &
+    IF (
+        ISFILTERED ( Dim_Geography[Region] ),
+        SELECTEDVALUE ( Dim_Geography[Region], "Multiple Regions" ),
+        "All Regions"
+    )
+

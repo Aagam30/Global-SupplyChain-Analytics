@@ -1,0 +1,387 @@
+SupplyChainX — Exploratory Data Analysis Summary
+=======================================================
+
+Monthly Sales Trend
+---------------------------------------------
+  2011-01: 98,898.4889
+  2011-02: 91,152.1570
+  2011-03: 145,729.3674
+  2011-04: 116,915.7642
+  2011-05: 146,747.8361
+  2011-06: 215,207.3802
+  2011-07: 115,510.4191
+  2011-08: 207,581.4912
+  2011-09: 290,214.4553
+  2011-10: 199,071.2640
+  2011-11: 298,496.5375
+  2011-12: 333,925.7346
+  2012-01: 135,780.7202
+  2012-02: 100,510.2170
+  2012-03: 163,076.7712
+  2012-04: 161,052.2695
+  2012-05: 208,364.8912
+  2012-06: 256,175.6984
+  2012-07: 145,236.7851
+  2012-08: 303,142.9424
+
+Monthly Profit Trend
+---------------------------------------------
+  2011-01: 8,321.8010
+  2011-02: 12,417.9070
+  2011-03: 15,303.5683
+  2011-04: 12,902.3244
+  2011-05: 12,183.8287
+  2011-06: 23,415.2470
+  2011-07: 5,585.0035
+  2011-08: 23,713.6677
+  2011-09: 35,776.8839
+  2011-10: 25,963.4183
+  2011-11: 32,709.1777
+  2011-12: 40,647.9840
+  2012-01: 10,401.6376
+  2012-02: 15,000.0962
+  2012-03: 17,992.9176
+  2012-04: 17,366.9672
+  2012-05: 29,876.7037
+  2012-06: 34,407.1536
+  2012-07: 15,585.3884
+  2012-08: 43,573.8786
+
+Quarterly Sales Trend
+---------------------------------------------
+  2011Q1: 335,780.0132
+  2011Q2: 478,870.9805
+  2011Q3: 613,306.3657
+  2011Q4: 831,493.5362
+  2012Q1: 399,367.7084
+  2012Q2: 625,592.8592
+  2012Q3: 737,768.8931
+  2012Q4: 914,709.2337
+  2013Q1: 565,019.5879
+  2013Q2: 834,839.4934
+  2013Q3: 933,036.9870
+  2013Q4: 1,072,850.3810
+  2014Q1: 689,206.6838
+  2014Q2: 932,986.9705
+  2014Q3: 1,196,482.8665
+  2014Q4: 1,481,189.3496
+
+Quarterly Profit Trend
+---------------------------------------------
+  2011Q1: 36,043.2762
+  2011Q2: 48,501.4001
+  2011Q3: 65,075.5552
+  2011Q4: 99,320.5801
+  2012Q1: 43,394.6514
+  2012Q2: 81,650.8246
+  2012Q3: 86,935.4473
+  2012Q4: 95,434.3558
+  2013Q1: 74,006.8304
+  2013Q2: 93,436.1459
+  2013Q3: 98,793.1634
+  2013Q4: 140,699.0904
+  2014Q1: 85,110.3467
+  2014Q2: 101,514.4617
+  2014Q3: 149,558.2186
+  2014Q4: 167,982.9433
+
+Yearly Sales Trend
+---------------------------------------------
+  2011: 2,259,450.8955
+  2012: 2,677,438.6944
+  2013: 3,405,746.4494
+  2014: 4,299,865.8706
+
+Yearly Profit Trend
+---------------------------------------------
+  2011: 248,940.8115
+  2012: 307,415.2791
+  2013: 406,935.2302
+  2014: 504,165.9705
+
+Category Analysis
+---------------------------------------------
+{'Category': 'Technology', 'Sales': 4744557.4981, 'Profit': 663778.7332, 'Orders': 8354}
+{'Category': 'Furniture', 'Sales': 4110874.1863, 'Profit': 285204.7238, 'Orders': 8195}
+{'Category': 'Office Supplies', 'Sales': 3787070.2255, 'Profit': 518473.8343, 'Orders': 19003}
+
+Subcategory Analysis
+---------------------------------------------
+{'Sub_Category': 'Phones', 'Sales': 1706824.1392, 'Profit': 216717.0058, 'Orders': 3133}
+{'Sub_Category': 'Copiers', 'Sales': 1509436.2733, 'Profit': 258567.5482, 'Orders': 2120}
+{'Sub_Category': 'Chairs', 'Sales': 1501681.7642, 'Profit': 140396.2675, 'Orders': 3187}
+{'Sub_Category': 'Bookcases', 'Sales': 1466572.2418, 'Profit': 161924.4195, 'Orders': 2284}
+{'Sub_Category': 'Storage', 'Sales': 1127085.8614, 'Profit': 108461.4898, 'Orders': 4534}
+{'Sub_Category': 'Appliances', 'Sales': 1011064.305, 'Profit': 141680.5894, 'Orders': 1686}
+{'Sub_Category': 'Machines', 'Sales': 779060.0671, 'Profit': 58867.873, 'Orders': 1422}
+{'Sub_Category': 'Tables', 'Sales': 757041.9244, 'Profit': -64083.3887, 'Orders': 836}
+{'Sub_Category': 'Accessories', 'Sales': 749237.0185, 'Profit': 129626.3062, 'Orders': 2889}
+{'Sub_Category': 'Binders', 'Sales': 461911.5057, 'Profit': 72449.846, 'Orders': 5392}
+{'Sub_Category': 'Furnishings', 'Sales': 385578.2559, 'Profit': 46967.4255, 'Orders': 2965}
+{'Sub_Category': 'Art', 'Sales': 372091.9659, 'Profit': 57953.9109, 'Orders': 4366}
+{'Sub_Category': 'Paper', 'Sales': 244291.7194, 'Profit': 59207.6827, 'Orders': 3234}
+{'Sub_Category': 'Supplies', 'Sales': 243074.2206, 'Profit': 22583.2631, 'Orders': 2281}
+{'Sub_Category': 'Envelopes', 'Sales': 170904.3016, 'Profit': 29601.1163, 'Orders': 2310}
+{'Sub_Category': 'Fasteners', 'Sales': 83242.3159, 'Profit': 11525.4241, 'Orders': 2304}
+{'Sub_Category': 'Labels', 'Sales': 73404.03, 'Profit': 15010.512, 'Orders': 2460}
+
+Region Analysis
+---------------------------------------------
+{'Region': 'Central', 'Sales': 2822302.5199, 'Profit': 311403.9816, 'Orders': 5249}
+{'Region': 'South', 'Sales': 1600907.0409, 'Profit': 140355.7662, 'Orders': 3270}
+{'Region': 'North', 'Sales': 1248165.6025, 'Profit': 194597.9525, 'Orders': 2356}
+{'Region': 'Oceania', 'Sales': 1100184.612, 'Profit': 120089.112, 'Orders': 1744}
+{'Region': 'Southeast Asia', 'Sales': 884423.169, 'Profit': 17852.329, 'Orders': 1517}
+{'Region': 'North Asia', 'Sales': 848309.781, 'Profit': 165578.421, 'Orders': 1150}
+{'Region': 'EMEA', 'Sales': 806161.311, 'Profit': 43897.971, 'Orders': 2462}
+{'Region': 'Africa', 'Sales': 783773.211, 'Profit': 88871.631, 'Orders': 2232}
+{'Region': 'Central Asia', 'Sales': 752826.567, 'Profit': 132480.187, 'Orders': 1026}
+{'Region': 'West', 'Sales': 725457.8245, 'Profit': 108418.4489, 'Orders': 1611}
+{'Region': 'East', 'Sales': 678781.24, 'Profit': 91522.78, 'Orders': 1401}
+{'Region': 'Caribbean', 'Sales': 324280.861, 'Profit': 34571.321, 'Orders': 855}
+{'Region': 'Canada', 'Sales': 66928.17, 'Profit': 17817.39, 'Orders': 201}
+
+Country Analysis
+---------------------------------------------
+{'Country': 'United States', 'Sales': 2297200.8603, 'Profit': 286397.0217, 'Orders': 5009}
+{'Country': 'Australia', 'Sales': 925235.853, 'Profit': 103907.433, 'Orders': 1420}
+{'Country': 'France', 'Sales': 858931.083, 'Profit': 109029.003, 'Orders': 1222}
+{'Country': 'China', 'Sales': 700562.025, 'Profit': 150683.085, 'Orders': 925}
+{'Country': 'Germany', 'Sales': 628840.0305, 'Profit': 107322.8205, 'Orders': 907}
+{'Country': 'Mexico', 'Sales': 622590.6175, 'Profit': 102818.0975, 'Orders': 1329}
+{'Country': 'India', 'Sales': 589650.105, 'Profit': 129071.835, 'Orders': 785}
+{'Country': 'United Kingdom', 'Sales': 528576.3, 'Profit': 111900.15, 'Orders': 775}
+{'Country': 'Indonesia', 'Sales': 404887.4979, 'Profit': 15608.6779, 'Orders': 698}
+{'Country': 'Brazil', 'Sales': 361106.419, 'Profit': 30090.499, 'Orders': 784}
+{'Country': 'Italy', 'Sales': 289709.658, 'Profit': 19828.758, 'Orders': 529}
+{'Country': 'Spain', 'Sales': 287146.68, 'Profit': 54390.12, 'Orders': 429}
+{'Country': 'Philippines', 'Sales': 183420.165, 'Profit': -16128.225, 'Orders': 326}
+{'Country': 'El Salvador', 'Sales': 177554.9032, 'Profit': 42023.2432, 'Orders': 375}
+{'Country': 'New Zealand', 'Sales': 172020.624, 'Profit': 16600.284, 'Orders': 315}
+{'Country': 'Cuba', 'Sales': 158854.9355, 'Profit': 38889.2155, 'Orders': 369}
+{'Country': 'Nicaragua', 'Sales': 149687.0646, 'Profit': 33401.4446, 'Orders': 315}
+{'Country': 'Guatemala', 'Sales': 131602.4668, 'Profit': 27944.6868, 'Orders': 266}
+{'Country': 'Dominican Republic', 'Sales': 126140.5813, 'Profit': -7613.4987, 'Orders': 389}
+{'Country': 'Iran', 'Sales': 113746.11, 'Profit': 26856.24, 'Orders': 312}
+
+City Analysis
+---------------------------------------------
+{'City': 'New York City', 'Sales': 256368.161, 'Profit': 62036.9837, 'Orders': 450}
+{'City': 'Los Angeles', 'Sales': 175851.341, 'Profit': 30440.7579, 'Orders': 384}
+{'City': 'Manila', 'Sales': 120886.9485, 'Profit': -11158.5615, 'Orders': 206}
+{'City': 'Seattle', 'Sales': 119540.742, 'Profit': 29156.0967, 'Orders': 212}
+{'City': 'San Francisco', 'Sales': 112669.092, 'Profit': 17507.3854, 'Orders': 265}
+{'City': 'Philadelphia', 'Sales': 109077.013, 'Profit': -13837.7674, 'Orders': 265}
+{'City': 'Sydney', 'Sales': 101945.517, 'Profit': 16002.807, 'Orders': 131}
+{'City': 'Jakarta', 'Sales': 94321.3242, 'Profit': 3826.9842, 'Orders': 164}
+{'City': 'London', 'Sales': 86945.805, 'Profit': 17378.715, 'Orders': 141}
+{'City': 'Mexico City', 'Sales': 85728.5518, 'Profit': 13342.2918, 'Orders': 162}
+{'City': 'Managua', 'Sales': 83707.498, 'Profit': 17853.718, 'Orders': 176}
+{'City': 'Santo Domingo', 'Sales': 78713.6634, 'Profit': -3569.5966, 'Orders': 238}
+{'City': 'Bangkok', 'Sales': 76049.8023, 'Profit': -7124.8977, 'Orders': 132}
+{'City': 'Brisbane', 'Sales': 75729.015, 'Profit': 10526.295, 'Orders': 98}
+{'City': 'Melbourne', 'Sales': 73939.164, 'Profit': 11304.0996, 'Orders': 126}
+{'City': 'Gold Coast', 'Sales': 72626.922, 'Profit': 4453.782, 'Orders': 103}
+{'City': 'Houston', 'Sales': 64504.7604, 'Profit': -10153.5485, 'Orders': 188}
+{'City': 'Perth', 'Sales': 64292.202, 'Profit': 8633.502, 'Orders': 93}
+{'City': 'Paris', 'Sales': 63315.867, 'Profit': 10327.437, 'Orders': 96}
+{'City': 'Vienna', 'Sales': 62023.53, 'Profit': 15660.84, 'Orders': 126}
+
+Market Analysis
+---------------------------------------------
+{'Market': 'APAC', 'Sales': 3585744.129, 'Profit': 436000.049, 'Orders': 5437}
+{'Market': 'EU', 'Sales': 2938089.0615, 'Profit': 372829.7415, 'Orders': 4593}
+{'Market': 'US', 'Sales': 2297200.8603, 'Profit': 286397.0217, 'Orders': 5009}
+{'Market': 'LATAM', 'Sales': 2164605.1671, 'Profit': 221643.4871, 'Orders': 5138}
+{'Market': 'EMEA', 'Sales': 806161.311, 'Profit': 43897.971, 'Orders': 2462}
+{'Market': 'Africa', 'Sales': 783773.211, 'Profit': 88871.631, 'Orders': 2232}
+{'Market': 'Canada', 'Sales': 66928.17, 'Profit': 17817.39, 'Orders': 201}
+
+Customer Segment Analysis
+---------------------------------------------
+{'Segment': 'Consumer', 'Sales': 6507949.4179, 'Profit': 749239.7821, 'Orders': 13104}
+{'Segment': 'Corporate', 'Sales': 3824697.5215, 'Profit': 441208.3287, 'Orders': 7673}
+{'Segment': 'Home Office', 'Sales': 2309854.9706, 'Profit': 277009.1806, 'Orders': 4687}
+
+Shipping Cost Analysis
+---------------------------------------------
+  total_shipping_cost: 1,352,820.6900
+  average_shipping_cost: 26.3759
+  shipping_cost_by_ship_mode: {'First Class': 41.0531, 'Same Day': 42.9375, 'Second Class': 30.4697, 'Standard Class': 19.9718}
+
+Discount Analysis
+---------------------------------------------
+{'Discount_Band': 'None', 'Avg_Profit_Margin': 0.2649, 'Total_Profit': 1770695.2732, 'Orders': 29009}
+{'Discount_Band': 'Low', 'Avg_Profit_Margin': 0.1713, 'Total_Profit': 338189.2614, 'Orders': 4679}
+{'Discount_Band': 'Medium', 'Avg_Profit_Margin': 0.1374, 'Total_Profit': 173254.8434, 'Orders': 6274}
+{'Discount_Band': 'High', 'Avg_Profit_Margin': -0.6105, 'Total_Profit': -814682.0867, 'Orders': 11328}
+
+Profit Analysis
+---------------------------------------------
+  total_profit: 1,467,457.2913
+  average_profit_per_order: 28.6110
+  profitable_share: 0.7424
+
+Sales Analysis
+---------------------------------------------
+  total_sales: 12,642,501.9099
+  average_sale_value: 246.4906
+  median_sale_value: 85.0530
+
+Correlation Matrix
+---------------------------------------------
+  Sales: {'Sales': 1.0, 'Profit': 0.4849, 'Discount': -0.0867, 'Quantity': 0.3136, 'Shipping_Cost': 0.7681, 'Delivery_Days': -0.0047}
+  Profit: {'Sales': 0.4849, 'Profit': 1.0, 'Discount': -0.3165, 'Quantity': 0.1044, 'Shipping_Cost': 0.3544, 'Delivery_Days': 0.0017}
+  Discount: {'Sales': -0.0867, 'Profit': -0.3165, 'Discount': 1.0, 'Quantity': -0.0199, 'Shipping_Cost': -0.0791, 'Delivery_Days': -0.0015}
+  Quantity: {'Sales': 0.3136, 'Profit': 0.1044, 'Discount': -0.0199, 'Quantity': 1.0, 'Shipping_Cost': 0.2726, 'Delivery_Days': 0.0043}
+  Shipping_Cost: {'Sales': 0.7681, 'Profit': 0.3544, 'Discount': -0.0791, 'Quantity': 0.2726, 'Shipping_Cost': 1.0, 'Delivery_Days': -0.1428}
+  Delivery_Days: {'Sales': -0.0047, 'Profit': 0.0017, 'Discount': -0.0015, 'Quantity': 0.0043, 'Shipping_Cost': -0.1428, 'Delivery_Days': 1.0}
+
+Abc Analysis Products
+---------------------------------------------
+{'Product_Name': 'Apple Smart Phone, Full Size', 'Sales': 86935.7786, 'cumulative_share': 0.0069, 'abc_class': 'A'}
+{'Product_Name': 'Cisco Smart Phone, Full Size', 'Sales': 76441.5306, 'cumulative_share': 0.0129, 'abc_class': 'A'}
+{'Product_Name': 'Motorola Smart Phone, Full Size', 'Sales': 73156.303, 'cumulative_share': 0.0187, 'abc_class': 'A'}
+{'Product_Name': 'Nokia Smart Phone, Full Size', 'Sales': 71904.5555, 'cumulative_share': 0.0244, 'abc_class': 'A'}
+{'Product_Name': 'Canon imageCLASS 2200 Advanced Copier', 'Sales': 61599.824, 'cumulative_share': 0.0293, 'abc_class': 'A'}
+{'Product_Name': 'Hon Executive Leather Armchair, Adjustable', 'Sales': 58193.4841, 'cumulative_share': 0.0339, 'abc_class': 'A'}
+{'Product_Name': 'Office Star Executive Leather Armchair, Adjustable', 'Sales': 50661.684, 'cumulative_share': 0.0379, 'abc_class': 'A'}
+{'Product_Name': 'Harbour Creations Executive Leather Armchair, Adjustable', 'Sales': 50121.516, 'cumulative_share': 0.0418, 'abc_class': 'A'}
+{'Product_Name': 'Samsung Smart Phone, Cordless', 'Sales': 48653.46, 'cumulative_share': 0.0457, 'abc_class': 'A'}
+{'Product_Name': 'Nokia Smart Phone, with Caller ID', 'Sales': 47877.7857, 'cumulative_share': 0.0495, 'abc_class': 'A'}
+{'Product_Name': 'Samsung Smart Phone, VoIP', 'Sales': 45406.328, 'cumulative_share': 0.0531, 'abc_class': 'A'}
+{'Product_Name': 'Cisco Smart Phone, with Caller ID', 'Sales': 43127.5008, 'cumulative_share': 0.0565, 'abc_class': 'A'}
+{'Product_Name': 'SAFCO Executive Leather Armchair, Black', 'Sales': 41923.53, 'cumulative_share': 0.0598, 'abc_class': 'A'}
+{'Product_Name': 'Cisco Smart Phone, Cordless', 'Sales': 41021.524, 'cumulative_share': 0.063, 'abc_class': 'A'}
+{'Product_Name': 'Novimex Executive Leather Armchair, Adjustable', 'Sales': 40585.1336, 'cumulative_share': 0.0663, 'abc_class': 'A'}
+{'Product_Name': 'Sauder Classic Bookcase, Traditional', 'Sales': 39108.303, 'cumulative_share': 0.0693, 'abc_class': 'A'}
+{'Product_Name': 'Motorola Smart Phone, Cordless', 'Sales': 38931.042, 'cumulative_share': 0.0724, 'abc_class': 'A'}
+{'Product_Name': 'Novimex Executive Leather Armchair, Red', 'Sales': 38814.802, 'cumulative_share': 0.0755, 'abc_class': 'A'}
+{'Product_Name': 'Eldon File Cart, Single Width', 'Sales': 34387.7287, 'cumulative_share': 0.0782, 'abc_class': 'A'}
+{'Product_Name': 'Hoover Stove, White', 'Sales': 32842.6043, 'cumulative_share': 0.0808, 'abc_class': 'A'}
+
+Abc Class Distribution
+---------------------------------------------
+  C: 1752
+  A: 1065
+  B: 971
+
+Pareto Analysis
+---------------------------------------------
+  total_products: 3788
+  products_driving_80pct_sales: 1065
+  products_driving_80pct_sales_share: 0.2812
+
+Outliers Sales
+---------------------------------------------
+  count: 5655
+  share_of_rows: 0.1103
+
+Outliers Profit
+---------------------------------------------
+  count: 9755
+  share_of_rows: 0.1902
+
+Outliers Discount
+---------------------------------------------
+  count: 4172
+  share_of_rows: 0.0813
+
+Outliers Shipping Cost
+---------------------------------------------
+  count: 5909
+  share_of_rows: 0.1152
+
+Top Products
+---------------------------------------------
+{'Product_Name': 'Apple Smart Phone, Full Size', 'Sales': 86935.7786}
+{'Product_Name': 'Cisco Smart Phone, Full Size', 'Sales': 76441.5306}
+{'Product_Name': 'Motorola Smart Phone, Full Size', 'Sales': 73156.303}
+{'Product_Name': 'Nokia Smart Phone, Full Size', 'Sales': 71904.5555}
+{'Product_Name': 'Canon imageCLASS 2200 Advanced Copier', 'Sales': 61599.824}
+{'Product_Name': 'Hon Executive Leather Armchair, Adjustable', 'Sales': 58193.4841}
+{'Product_Name': 'Office Star Executive Leather Armchair, Adjustable', 'Sales': 50661.684}
+{'Product_Name': 'Harbour Creations Executive Leather Armchair, Adjustable', 'Sales': 50121.516}
+{'Product_Name': 'Samsung Smart Phone, Cordless', 'Sales': 48653.46}
+{'Product_Name': 'Nokia Smart Phone, with Caller ID', 'Sales': 47877.7857}
+
+Bottom Products
+---------------------------------------------
+{'Product_Name': 'Cubify CubeX 3D Printer Double Head Print', 'Profit': -8879.9704}
+{'Product_Name': 'Lexmark MX611dhe Monochrome Laser Printer', 'Profit': -4589.973}
+{'Product_Name': 'Motorola Smart Phone, Cordless', 'Profit': -4447.038}
+{'Product_Name': 'Cubify CubeX 3D Printer Triple Head Print', 'Profit': -3839.9904}
+{'Product_Name': 'Bevis Round Table, Adjustable Height', 'Profit': -3649.894}
+{'Product_Name': 'Bevis Computer Table, Fully Assembled', 'Profit': -3509.5638}
+{'Product_Name': 'Rogers Lockers, Blue', 'Profit': -2893.4908}
+{'Product_Name': 'Chromcraft Bull-Nose Wood Oval Conference Tables & Bases', 'Profit': -2876.1156}
+{'Product_Name': 'Bevis Wood Table, with Bottom Storage', 'Profit': -2782.588}
+{'Product_Name': 'Lesro Training Table, Rectangular', 'Profit': -2581.2834}
+
+Top Customers
+---------------------------------------------
+{'Customer_Name': 'Tom Ashbrook', 'Sales': 40488.0708}
+{'Customer_Name': 'Tamara Chand', 'Sales': 37457.333}
+{'Customer_Name': 'Greg Tran', 'Sales': 35550.9543}
+{'Customer_Name': 'Christopher Conant', 'Sales': 35187.0764}
+{'Customer_Name': 'Sean Miller', 'Sales': 35170.933}
+{'Customer_Name': 'Bart Watters', 'Sales': 32310.4465}
+{'Customer_Name': 'Natalie Fritzler', 'Sales': 31781.2585}
+{'Customer_Name': 'Fred Hopkins', 'Sales': 30400.6745}
+{'Customer_Name': 'Jane Waco', 'Sales': 30288.4503}
+{'Customer_Name': 'Hunter Lopez', 'Sales': 30243.5666}
+
+Top Countries
+---------------------------------------------
+{'Country': 'United States', 'Sales': 2297200.8603}
+{'Country': 'Australia', 'Sales': 925235.853}
+{'Country': 'France', 'Sales': 858931.083}
+{'Country': 'China', 'Sales': 700562.025}
+{'Country': 'Germany', 'Sales': 628840.0305}
+{'Country': 'Mexico', 'Sales': 622590.6175}
+{'Country': 'India', 'Sales': 589650.105}
+{'Country': 'United Kingdom', 'Sales': 528576.3}
+{'Country': 'Indonesia', 'Sales': 404887.4979}
+{'Country': 'Brazil', 'Sales': 361106.419}
+
+Top Cities
+---------------------------------------------
+{'City': 'New York City', 'Sales': 256368.161}
+{'City': 'Los Angeles', 'Sales': 175851.341}
+{'City': 'Manila', 'Sales': 120886.9485}
+{'City': 'Seattle', 'Sales': 119540.742}
+{'City': 'San Francisco', 'Sales': 112669.092}
+{'City': 'Philadelphia', 'Sales': 109077.013}
+{'City': 'Sydney', 'Sales': 101945.517}
+{'City': 'Jakarta', 'Sales': 94321.3242}
+{'City': 'London', 'Sales': 86945.805}
+{'City': 'Mexico City', 'Sales': 85728.5518}
+
+Top Markets
+---------------------------------------------
+{'Market': 'APAC', 'Sales': 3585744.129}
+{'Market': 'EU', 'Sales': 2938089.0615}
+{'Market': 'US', 'Sales': 2297200.8603}
+{'Market': 'LATAM', 'Sales': 2164605.1671}
+{'Market': 'EMEA', 'Sales': 806161.311}
+{'Market': 'Africa', 'Sales': 783773.211}
+{'Market': 'Canada', 'Sales': 66928.17}
+
+Top Categories
+---------------------------------------------
+{'Category': 'Technology', 'Sales': 4744557.4981}
+{'Category': 'Furniture', 'Sales': 4110874.1863}
+{'Category': 'Office Supplies', 'Sales': 3787070.2255}
+
+Top Subcategories
+---------------------------------------------
+{'Sub_Category': 'Phones', 'Sales': 1706824.1392}
+{'Sub_Category': 'Copiers', 'Sales': 1509436.2733}
+{'Sub_Category': 'Chairs', 'Sales': 1501681.7642}
+{'Sub_Category': 'Bookcases', 'Sales': 1466572.2418}
+{'Sub_Category': 'Storage', 'Sales': 1127085.8614}
+{'Sub_Category': 'Appliances', 'Sales': 1011064.305}
+{'Sub_Category': 'Machines', 'Sales': 779060.0671}
+{'Sub_Category': 'Tables', 'Sales': 757041.9244}
+{'Sub_Category': 'Accessories', 'Sales': 749237.0185}
+{'Sub_Category': 'Binders', 'Sales': 461911.5057}

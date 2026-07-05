@@ -1,0 +1,29 @@
+kpi_name,kpi_value
+total_sales,12642501.90988
+total_profit,1467457.29128
+overall_profit_margin,0.11607332960995605
+total_orders,25035
+total_line_items,51290
+average_order_value,504.9930860746954
+average_profit_per_order,58.61622893069703
+average_discount,0.14290754533047378
+average_shipping_cost,26.375915188145836
+profitable_line_items_pct,0.7424059270813024
+loss_making_line_items_pct,0.24457009163579646
+average_delivery_days,3.96937024761162
+late_delivery_rate,0.1815558588418795
+fast_shipping_rate,0.22008188730746733
+inventory_turnover_proxy,17.325301204819276
+stockout_proxy_rate,0.9041083689597098
+unique_customers,1590
+average_customer_lifetime_value,7951.25906281761
+median_customer_lifetime_value,6248.13559
+unique_products,10292
+top_region_by_sales,Central
+top_market_by_sales,APAC
+top_country_by_sales,United States
+top_category_by_sales,Technology
+top_category_by_profit,Technology
+top_subcategory_by_sales,Phones
+top_product_by_sales,"Apple Smart Phone, Full Size"
+top_customer_by_sales,Tom Ashbrook

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+build/
+dist/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data outputs — raw data and generated reports/charts ARE tracked so the
+# repository is browsable on GitHub without running the pipeline first.
+# Only the noisy, purely-operational log file is excluded.
+data/processed/*.parquet
+reports/pipeline.log
+!reports/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI (binary — track via Git LFS if you add a real .pbix)
+*.pbix.lock
+
+# Environment / secrets
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
