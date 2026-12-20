@@ -340,7 +340,7 @@ Regenerate these mockups any time with `python dashboards/generate_mockups.py`
 ## Installation
 
 ```bash
-cd SupplyChainX
+cd Global-SupplyChain-Analytics
 python -m venv .venv
 
 # Windows
